@@ -1,0 +1,26 @@
+V "GNAT Lib v13"
+M P W=b
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U show_renaming%b	show_renaming.adb	157f60ce NE OO SU IL
+W a_procedure_with_v_long_name%s  a_procedure_with_v_long_name.adb  a_procedure_with_v_long_name.ali
+
+D a_procedure_with_v_long_name.ads  20260215192540 f060abbc a_procedure_with_v_long_name%s
+D show_renaming.adb	20260215192836 e51fcb72 show_renaming%b
+D system.ads		20240521074738 426dafb8 system%s
+G a e
+G c Z b b [show_renaming standard 3 11 none]
+G r c none [show_renaming standard 3 11 none] [a_procedure_with_v_long_name standard 2 11 none]
+X 1 a_procedure_with_v_long_name.ads
+2U11*a_procedure_with_v_long_name 2|1w6 11r7
+X 2 show_renaming.adb
+3U11*show_renaming 3b11 14l5 14t18
+10U14 show=11:7 13s4
+10a19 S{string}
+

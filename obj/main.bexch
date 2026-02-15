@@ -1,0 +1,37 @@
+[GENERATED OBJECT FILE]
+b__main.o
+[PROJECT FILES]
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/learning_ada.gpr
+20260213235912 f9e5252a21f82000831fb5020e6c1c50
+[BOUND OBJECT FILES]
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/a_procedure_with_v_long_name.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/check_direction.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/check_positive.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/dates.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/greet_5a.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/greet_5a_bare.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/greet_5a_reverse.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/greet_5a_while.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/greet_arr.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/img_rename.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/increment.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/month_example.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/operations.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/param_modes.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/prop.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/show_increment.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/show_renaming.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/week.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/week-child.o
+/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/main.o
+[GENERATED SOURCE FILES]
+b__main.ads
+b__main.adb
+b__main.ali
+[RESULTING OPTIONS]
+-L/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/
+-L/home/hibiya/Documents/Programming/swe/Mastering/Ada_Lang/obj/
+-L/usr/lib/gcc/x86_64-linux-gnu/13/adalib/
+-shared
+-lgnat-13
+-ldl

@@ -1,0 +1,170 @@
+V "GNAT Lib v13"
+M P W=b
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P SS ZX
+
+RN
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U main%b		main.adb		5429d082 NE OO SU IL
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W check_direction%b	check_direction.adb	check_direction.ali
+W check_positive%b	check_positive.adb	check_positive.ali
+W dates%s		dates.adb		dates.ali
+W greet_5a%b		greet_5a.adb		greet_5a.ali
+W greet_5a_bare%b	greet_5a_bare.adb	greet_5a_bare.ali
+W greet_5a_reverse%b	greet_5a_reverse.adb	greet_5a_reverse.ali
+W greet_5a_while%b	greet_5a_while.adb	greet_5a_while.ali
+W greet_arr%b		greet_arr.adb		greet_arr.ali
+W img_rename%b		img_rename.adb		img_rename.ali
+W month_example%b	month_example.adb	month_example.ali
+W operations%s		operations.adb		operations.ali
+W param_modes%b		param_modes.adb		param_modes.ali
+W prop%b		prop.adb		prop.ali
+W show_increment%b	show_increment.adb	show_increment.ali
+W show_renaming%b	show_renaming.adb	show_renaming.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+W week%s		week.ads		week.ali
+W week.child%s		week-child.adb		week-child.ali
+
+D a_procedure_with_v_long_name.ads  20260215192540 f060abbc a_procedure_with_v_long_name%s
+D ada.ads		20240521074738 76789da1 ada%s
+D a-assert.ads		20240521074737 ba465f5c ada.assertions%s
+D a-except.ads		20240521074738 2a7d8d70 ada.exceptions%s
+D a-inteio.ads		20240521074738 f64b89a4 ada.integer_text_io%s
+D a-ioexce.ads		20240521074738 40018c65 ada.io_exceptions%s
+D a-numeri.ads		20240521074738 84bea7a3 ada.numerics%s
+D a-nubinu.ads		20240521074738 93f1f3d1 ada.numerics.big_numbers%s
+D a-nbnbig.ads		20240521074738 711e0174 ada.numerics.big_numbers.big_integers_ghost%s
+D a-stream.ads		20240521074738 119b8fb3 ada.streams%s
+D a-string.ads		20240521074738 90ac6797 ada.strings%s
+D a-sttebu.ads		20240521074738 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20240521074738 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20240521074738 9eaa38c6 ada.tags%s
+D a-textio.ads		20240521074738 5c2c6153 ada.text_io%s
+D a-tiinio.ads		20240521074738 e58fa6fb ada.text_io.integer_io%s
+D a-unccon.ads		20240521074738 0e9b276f ada.unchecked_conversion%s
+D check_direction.adb	20260214015626 e9ef7585 check_direction%b
+D check_positive.adb	20260214011650 a91ea75d check_positive%b
+D dates.ads		20260215204418 e0c2fba5 dates%s
+D greet_5a.adb		20260214132754 b3cba0a6 greet_5a%b
+D greet_5a_bare.adb	20260214134629 da483eda greet_5a_bare%b
+D greet_5a_reverse.adb	20260214133755 2d5799b3 greet_5a_reverse%b
+D greet_5a_while.adb	20260214142924 88b41bbd greet_5a_while%b
+D greet_arr.adb		20260215212253 0a6daf27 greet_arr%b
+D img_rename.adb	20260215194013 16103983 img_rename%b
+D increment.ads		20260214155430 4014dffa increment%s
+D interfac.ads		20240521074738 15f799c2 interfaces%s
+D i-cstrea.ads		20240521074738 e53d8b8e interfaces.c_streams%s
+D main.adb		20260215212233 f8573b70 main%b
+D month_example.adb	20260215213037 73f0e842 month_example%b
+D operations.ads	20260215194935 923700a8 operations%s
+D param_modes.adb	20260215192349 1a5c58fd param_modes%b
+D prop.adb		20260214143712 6de8d959 prop%b
+D show_increment.adb	20260214155545 93dbc322 show_increment%b
+D show_renaming.adb	20260215192836 e51fcb72 show_renaming%b
+D system.ads		20240521074738 426dafb8 system%s
+D s-assert.ads		20240521074738 9c4520c7 system.assertions%s
+D s-casuti.ads		20240521074738 cf13d755 system.case_util%s
+D s-conca2.ads		20240521074738 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20240521074738 8a7a19a2 system.concat_3%s
+D s-crtl.ads		20240521074738 8a0692f8 system.crtl%s
+D s-exctab.ads		20240521074738 91bef6ef system.exception_table%s
+D s-ficobl.ads		20240521074738 dc5161d4 system.file_control_block%s
+D s-imagei.ads		20240521074738 c707dfd0 system.image_i%s
+D s-imgint.ads		20240521074738 d4a52a9b system.img_int%s
+D s-parame.ads		20240904144414 1f39ba92 system.parameters%s
+D s-putima.ads		20240521074738 17291fe4 system.put_images%s
+D s-secsta.ads		20240521074738 578279f5 system.secondary_stack%s
+D s-soflin.ads		20240521074738 df77073e system.soft_links%s
+D s-stache.ads		20240521074738 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20240521074738 1c9580f6 system.standard_library%s
+D s-stoele.ads		20240521074738 ab5468e4 system.storage_elements%s
+D s-stoele.adb		20240521074738 8f5a9db6 system.storage_elements%b
+D s-traent.ads		20240521074738 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20240521074738 fa2a7f59 system.unsigned_types%s
+D s-valint.ads		20240521074738 1f610d7a system.val_int%s
+D s-valuns.ads		20240521074738 e8a1f424 system.val_uns%s
+D s-valuti.ads		20240521074738 fcd603d8 system.val_util%s
+D s-valuei.ads		20240521074738 11081e09 system.value_i%s
+D s-vaispe.ads		20240521074738 44130d39 system.value_i_spec%s
+D s-valueu.ads		20240521074738 18770347 system.value_u%s
+D s-vauspe.ads		20240521074738 a67b2f28 system.value_u_spec%s
+D s-wchcon.ads		20240521074738 d9032363 system.wch_con%s
+D s-widuns.ads		20240521074738 866a5800 system.wid_uns%s
+D s-widthu.ads		20240521074738 b32f15e2 system.width_u%s
+D week.ads		20260215194318 f5cb684c week%s
+D week-child.ads	20260215200708 95002058 week.child%s
+G a e
+G c Z b b [main standard 29 11 none]
+G r c none [main standard 29 11 none] [increment_by operations 2 13 none]
+G r c none [main standard 29 11 none] [get_first_of_week week__child 6 13 none]
+G r c none [main standard 29 11 none] [display_month dates 25 14 none]
+G r c none [main standard 29 11 none] [increase_month dates 22 14 none]
+G r c none [main standard 29 11 none] [greet_arr standard 3 11 none]
+G r c none [main standard 29 11 none] [month_example standard 3 11 none]
+X 2 ada.ads
+16K9*Ada 20e8 30|8r6 8r23 31r24 43r4
+X 15 a-textio.ads
+58K13*Text_IO 787e16 30|8w10 8r27 31r28 43r8
+566U14*Put_Line 30|43s16 44s4 60s4 62s4 63s4 64s8 69s4
+X 18 check_direction.adb
+4U11*Check_Direction 30|10w6
+X 19 check_positive.adb
+4U11*Check_Positive 30|9w6
+X 20 dates.ads
+1K9*dates 27e10 30|23w6 23r17 37r8 67r4 70r4 72r4
+5n7*January{4E9} 30|38r32
+12R9*Date 20e14 30|37r14
+15i7*Day{integer} 30|37m23
+17e7*Month{4E9} 30|38m23
+19i7*Year{integer} 30|39m23
+22U14*Increase_Month 30|70s10
+25U14*Display_Month 30|67s10 72s10
+X 21 greet_5a.adb
+3U11*greet_5a 30|11w6
+X 22 greet_5a_bare.adb
+3U11*greet_5a_bare 30|13w6
+X 23 greet_5a_reverse.adb
+3U11*greet_5a_reverse 30|12w6
+X 24 greet_5a_while.adb
+3U11*greet_5a_while 30|14w6
+X 25 greet_arr.adb
+3U11*greet_arr 30|24w6 74s4
+X 26 img_rename.adb
+3U11*img_rename 30|19w6
+X 30 main.adb
+29U11*main 29b11 78l5 78t9
+31K12 TIO=31:28 64r4
+37r4 D{20|12R9} 67r24 70m25 70r25 72r24
+X 31 month_example.adb
+3U11*month_example 30|25w6 76s4
+X 32 operations.ads
+1K9*operations 30|21w6 62r44 32|7e15
+2V13*Increment_By{integer} 30|62s55
+X 33 param_modes.adb
+25U11*param_modes 30|17w6
+X 34 prop.adb
+3U11*prop 30|15w6
+X 35 show_increment.adb
+5U11*show_increment 30|16w6
+X 36 show_renaming.adb
+3U11*show_renaming 30|18w6
+X 67 week.ads
+1K9*Week 30|20w6 22r6 22r22 60r44 67|11e10
+10a4*Sun{string} 30|60r49
+X 68 week-child.ads
+5K14*Child 30|22w11 22r27 68|7e15
+6V13*Get_First_Of_Week{string} 30|63s44
+

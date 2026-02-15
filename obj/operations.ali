@@ -1,0 +1,28 @@
+V "GNAT Lib v13"
+A -gnatA
+A -mtune=generic
+A -march=x86-64
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U operations%b		operations.adb		d392a391 NE OO PK IL
+
+U operations%s		operations.ads		923700a8 EE NE OO PK IL
+
+D operations.ads	20260215194935 923700a8 operations%s
+D operations.adb	20260215195407 41a5a339 operations%b
+D system.ads		20240521074738 426dafb8 system%s
+G a e
+G c Z s b [increment_by operations 2 13 none]
+G c Z s b [get_increment_value operations 6 13 none]
+X 1 operations.ads
+1K9*operations 7l5 7e15 2|1b14 18l5 18t15
+2V13*Increment_By{integer} 3>7 4>7 2|4b13 12l8 12t20
+3i7 I{integer} 2|5b7 11r14
+4i7 Incr{integer} 2|6b7 8r10 9r28
+6V13*Get_Increment_Value{integer} 2|14b13 17l8 17t27
+X 2 operations.adb
+2i4 Last_Increment{integer} 9m10 11r18 16r14
+
